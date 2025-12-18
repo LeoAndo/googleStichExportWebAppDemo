@@ -1,0 +1,7 @@
+{
+  "name": "Ski Dashboard",
+  "description": "A high-performance ski tracking dashboard with real-time statistics, historical analysis, and AI-powered performance insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
